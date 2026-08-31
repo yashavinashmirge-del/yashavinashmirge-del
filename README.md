@@ -41,7 +41,7 @@ I'm an aspiring software developer focused on building a strong foundation in pr
 
 | Stack | Repository | Description |
 |-------|------------|--------------|
-| ☕ Java | [JAVA_PROGRAMMMING](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMING) | Java programs covering concepts, practice problems & coding exercises |
+| ☕ Java | [JAVA_PROGRAMMMING](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMMING) | Java programs covering concepts, practice problems & coding exercises |
 | ➕ C++ | [CPP_PROGRAMMING](https://github.com/yashavinashmirge-del/CPP_PROGRAMMING) | C++ programs covering OOP concepts, practice problems & coding exercises |
 | 🔧 C | [C_PROGRAMMING](https://github.com/yashavinashmirge-del/C_PROGRAMMING) | C programs covering concepts, practice problems & coding exercises |
 | 🐍 Python | [Python_Udemy](https://github.com/yashavinashmirge-del/Python_Udemy) | Python practice programs from a Udemy course |
