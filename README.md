@@ -2,7 +2,7 @@
 
 # Hi, I'm Yash Avinash Mirge 👋
 
-### Aspiring Software Developer · Java Full Stack Developer
+### Aspiring Software Developer · Java Full-Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=550&lines=Learning+Java+%26+Spring+Boot+;App+%26+Web+Development+;Building+Backend-Focused+Projects;Open+to+Internships+%26+Entry-Level+Roles" alt="Typing SVG" />
 
@@ -21,61 +21,62 @@
 
 I'm an aspiring software developer focused on building a strong foundation in programming fundamentals, backend engineering, and full-stack development. My work centers on writing clean, well-structured Java code and understanding how backend systems are designed, while steadily developing full-stack capability along the way.
 
-| | |
+| Area | Focus |
 |---|---|
-| 🔭 **Learning** | Core & Advanced Java, Spring Boot, SQL, MongoDB, Data Structures & Algorithms |
-| 🌱 **Building** | Java & Node.js-based backend projects and full-stack applications |
-| 🎯 **Open to** | Internships and entry-level Software Engineer / Java Developer / App & Web Developer roles |
+| 🔭 **Learning** | Core and advanced Java, Spring Boot, SQL, MongoDB, data structures and algorithms |
+| 🌱 **Building** | Java and Node.js backend projects and full-stack applications |
+| 🎯 **Open to** | Internships and entry-level Software Engineer, Java Developer, and App or Web Developer roles |
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,html,css,js,react,nextjs,spring,mysql,mongodb,docker,git,github,vscode,idea,androidstudio,postman,bun,ios" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,html,css,js,react,nextjs,spring,mysql,mongodb,docker,git,github,vscode,idea,androidstudio,postman,bun" />
 </p>
-
 
 ### 🚀 Project Highlights
 
-
-
 | Project | Description | Technology |
 |---|---|---|
-| [Chat Messenger with Logging](https://github.com/yashavinashmirge-del/PRO_CHAT) | • Implemented real-time messaging system using TCP sockets <br> • Maintained timestamp-based chat logging mechanism | Java, Socket Programming |
-| [MarvellousFullStack](https://github.com/yashavinashmirge-del/MarvellousFullStack) |  • A RESTful backend for managing batch/course enrollment records (id, name, fees), built with a layered Controller–Service–Repository architecture and tested via Postman, with MongoDB as the persistence layer. | Java 17,<br> Spring Boot,<br> MongoDB,<br> postman <br>|
-| [Custom Virtual File System (CVFS)](https://github.com/yashavinashmirge-del/CVFS_PROJECT) | • Built a from-scratch, in-memory simulation of core Linux file system internals with a custom interactive shell (`Marvellous CVFS :>`) <br> • Implemented self-written versions of system calls (`creat`, `read`, `write`, `stat`, `unlink`, `ls`) along with core OS data structures — Boot Block, Super Block, Inode List (DILB), UAREA, and File Table with UFDT | C, System Programming |
-| [AI Story Generator App](https://github.com/yashavinashmirge-del/AI_STORY_GENRATOR_APP) | • Cross-platform mobile app (Android/iOS/Web) for generating AI-written stories, built with Expo Router for file-based navigation <br> • Integrated the Vercel AI SDK with OpenRouter as the model provider to stream AI-generated story content, with Zod for schema validation and AsyncStorage for local persistence | React Native, Expo, TypeScript, Vercel AI SDK, OpenRouter |
-| [Study Tracker](https://github.com/yashavinashmirge-del/STUDY-TRACKER) | • Developed console-based study activity tracker with CSV export functionality <br> • Modeled study sessions using a StudyLog data class and an ArrayList-backed StudyTracker manager | Java |
-| [AI Resume & Interview Prep](https://github.com/yashavinashmirge-del/AI_RESUME_PROJECT) | • Developed full-stack app that generates match scores, interview questions, skill-gap analysis and preparation plans from a resume and job description using Google Gemini <br> • Implemented JWT authentication with token blacklisting and tailored resume PDF export using Puppeteer | React, Node.js, Express, MongoDB |
-| [Marvellous FTP](https://github.com/yashavinashmirge-del/Marvellous-FTTP) | • Developed multi-client file transfer application using Java TCP sockets with a thread-per-client server <br> • Implemented file upload, download and inspection commands with chunked transfer and size-based verification | Java |
-| [Parking Management System](https://github.com/yashavinashmirge-del/Parking-Management-System-design--) | • Designed console-based multi-floor parking lot system with automatic spot allocation, ticketing, hourly billing and Cash/UPI/Card payments <br> • Applied Singleton, Factory, Strategy and Observer design patterns for modular, extensible design | Java |
-| [CodeMaster](https://github.com/yashavinashmirge-del/CodeMaster) | • Developed full-stack learning platform for C, C++, Java and JavaScript with lessons, practice submissions, progress tracking and an optional AI tutor <br> • Implemented role-based access (Student, Admin, Super Admin), Google/GitHub OAuth login and code execution through an external compiler API | React, Node.js, Express, MongoDB |
+| [Chat Messenger with Logging](https://github.com/yashavinashmirge-del/PRO_CHAT) | Real-time messaging using TCP sockets with timestamp-based chat logging | Java, Socket Programming |
+| [MarvellousFullStack](https://github.com/yashavinashmirge-del/MarvellousFullStack) | RESTful backend for managing batch and course enrollment records using a layered Controller–Service–Repository architecture, with MongoDB persistence and Postman testing | Java 17, Spring Boot, MongoDB, Postman |
+| [Custom Virtual File System (CVFS)](https://github.com/yashavinashmirge-del/CVFS_PROJECT) | In-memory simulation of Linux file system internals with a custom interactive shell | C, System Programming |
+| [AI Story Generator App](https://github.com/yashavinashmirge-del/AI_STORY_GENRATOR_APP) | Cross-platform app for generating AI-written stories, built with Expo Router and backed by Vercel AI SDK and OpenRouter | React Native, Expo, TypeScript, Vercel AI SDK, OpenRouter |
+| [Study Tracker](https://github.com/yashavinashmirge-del/STUDY-TRACKER) | Console-based study activity tracker with CSV export and ArrayList-backed session management | Java |
+| [AI Resume & Interview Prep](https://github.com/yashavinashmirge-del/AI_RESUME_PROJECT) | Full-stack app for resume analysis, match scoring, interview preparation and tailored resume PDF export | React, Node.js, Express, MongoDB |
+| [Marvellous FTP](https://github.com/yashavinashmirge-del/Marvellous-FTTP) | Multi-client file transfer application using Java TCP sockets with a thread-per-client server | Java, TCP Sockets |
+| [Parking Management System](https://github.com/yashavinashmirge-del/Parking-Management-System-design--) | Console-based multi-floor parking lot with automatic allocation, ticketing, billing and multiple payment methods | Java, Design Patterns |
+| [CodeMaster](https://github.com/yashavinashmirge-del/CodeMaster) | Full-stack learning platform for C, C++, Java and JavaScript with lessons, practice submissions, progress tracking and an AI tutor | React, Node.js, Express, MongoDB |
 
+---
+
+## 🚀 Programming Practice
+
+| Repository | Focus |
+|---|---|
+| [C Programming](https://github.com/yashavinashmirge-del/C_PROGRAMMING) | C fundamentals and system programming |
+| [C++ Programming](https://github.com/yashavinashmirge-del/CPP_PROGRAMMING) | Object-oriented programming and DSA |
+| [Java Programming](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMMING) | Core and advanced Java |
+| [Python Programming](https://github.com/yashavinashmirge-del/PYTHON_MARVELLOUS) | Python applications and exercises |
+| [Go Programming](https://github.com/yashavinashmirge-del/GO_PROGRAMMING) | Go fundamentals |
+| [Rust Programming](https://github.com/yashavinashmirge-del/RUST_PROGRAMMING) | Rust fundamentals |
 
 ---
 
-## 🚀 Languages 
+## 💡 Domains
 
-| Language |
-| ----|
-| [**C_PROGRAMMING**](https://github.com/yashavinashmirge-del/C_PROGRAMMING) |
-| [**C++_PROGRAMMING**](https://github.com/yashavinashmirge-del/CPP_PROGRAMMING) |
-| [**Java_PROGRAMMING**](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMMING) |
-| [**Python_PROGRAMMING**](https://github.com/yashavinashmirge-del/PYTHON_MARVELLOUS) |
-| [**Go_PROGRAMMING**](https://github.com/yashavinashmirge-del/GO_PROGRAMMING) |
-| [**Rust_PROGRAMMING**](https://github.com/yashavinashmirge-del/RUST_PROGRAMMING) |
+- Backend Development
+- Full-Stack Development
+- System Programming
+- Mobile Application Development
+- AI-Powered Applications
 
 ---
-## Domains
-| Domain |
-| ----|
 
- _ _ _ _ _
+## 🎯 Coding Platform Activity
 
- ## CODING PLATFORM ACTIVE
- [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YashAvinashMirge/)
-
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YashAvinashMirge/)
 
 ---
 
