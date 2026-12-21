@@ -32,7 +32,7 @@ I'm an aspiring software developer focused on building a strong foundation in pr
 ### 🛠️ Tech Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,html,css,js,react,nextjs,spring,mysql,mongodb,docker,git,github,vscode,idea,androidstudio,postman,bun" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,html,css,js,react,nextjs,spring,mysql,mongodb,docker,git,github,vscode,idea,androidstudio,postman,bun,go,rust" />
 </p>
 
 ### 🚀 Project Highlights
