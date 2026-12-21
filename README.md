@@ -35,13 +35,6 @@ I'm an aspiring software developer focused on building a strong foundation in pr
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,html,css,js,react,nextjs,spring,mysql,mongodb,docker,git,github,vscode,idea,androidstudio,postman,bun,ios" />
 </p>
 
----
-
-## 🚀 Languages & Stacks
-
-
-
----
 
 ### 🚀 Project Highlights
 
@@ -58,6 +51,23 @@ I'm an aspiring software developer focused on building a strong foundation in pr
 | [Marvellous FTP](https://github.com/yashavinashmirge-del/Marvellous-FTTP) | • Developed multi-client file transfer application using Java TCP sockets with a thread-per-client server <br> • Implemented file upload, download and inspection commands with chunked transfer and size-based verification | Java |
 | [Parking Management System](https://github.com/yashavinashmirge-del/Parking-Management-System-design--) | • Designed console-based multi-floor parking lot system with automatic spot allocation, ticketing, hourly billing and Cash/UPI/Card payments <br> • Applied Singleton, Factory, Strategy and Observer design patterns for modular, extensible design | Java |
 | [CodeMaster](https://github.com/yashavinashmirge-del/CodeMaster) | • Developed full-stack learning platform for C, C++, Java and JavaScript with lessons, practice submissions, progress tracking and an optional AI tutor <br> • Implemented role-based access (Student, Admin, Super Admin), Google/GitHub OAuth login and code execution through an external compiler API | React, Node.js, Express, MongoDB |
+
+
+---
+
+## 🚀 Languages & Stacks
+
+| Language | link |
+| ----|-----|
+| **C_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/C_PROGRAMMING) |
+| **C++_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/CPP_PROGRAMMING) |
+| **Java_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMMING) |
+| **Python_PROGRAMMING** |[Link](https://github.com/yashavinashmirge-del/PYTHON_MARVELLOUS) |
+| **Go_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/GO_PROGRAMMING) |
+| **Rust_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/RUST_PROGRAMMING) |
+
+---
+
  _ _ _ _ _
 
  ## CODING PLATFORM ACTIVE
