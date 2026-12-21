@@ -55,18 +55,21 @@ I'm an aspiring software developer focused on building a strong foundation in pr
 
 ---
 
-## 🚀 Languages & Stacks
+## 🚀 Languages 
 
-| Language | link |
-| ----|-----|
-| **C_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/C_PROGRAMMING) |
-| **C++_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/CPP_PROGRAMMING) |
-| **Java_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMMING) |
-| **Python_PROGRAMMING** |[Link](https://github.com/yashavinashmirge-del/PYTHON_MARVELLOUS) |
-| **Go_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/GO_PROGRAMMING) |
-| **Rust_PROGRAMMING** | [Link](https://github.com/yashavinashmirge-del/RUST_PROGRAMMING) |
+| Language |
+| ----|
+| [**C_PROGRAMMING**](https://github.com/yashavinashmirge-del/C_PROGRAMMING) |
+| [**C++_PROGRAMMING**](https://github.com/yashavinashmirge-del/CPP_PROGRAMMING) |
+| [**Java_PROGRAMMING**](https://github.com/yashavinashmirge-del/JAVA_PROGRAMMMING) |
+| [**Python_PROGRAMMING**](https://github.com/yashavinashmirge-del/PYTHON_MARVELLOUS) |
+| [**Go_PROGRAMMING**](https://github.com/yashavinashmirge-del/GO_PROGRAMMING) |
+| [**Rust_PROGRAMMING**](https://github.com/yashavinashmirge-del/RUST_PROGRAMMING) |
 
 ---
+## Domains
+| Domain |
+| ----|
 
  _ _ _ _ _
 
